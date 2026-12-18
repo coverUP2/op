@@ -9,8 +9,8 @@ on:
   
 
 env:
-  REPO_URL: https://github.com/CoverUp137/immortalwrt-mt798x.git
-  REPO_BRANCH: openwrt-21.02
+  REPO_URL: https://github.com/coverUP2/immortalwrt-mt798x.git
+  REPO_BRANCH: add-netcore-n60-pro
   FEEDS_CONF: feeds.conf.default
   CONFIG_FILE: 237/hkn60pro.config
   DIY_P1_SH: 237/diy3.sh
